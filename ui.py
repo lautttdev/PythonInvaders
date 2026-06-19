@@ -16,12 +16,12 @@ class UI:
         self.font = pygame.font.Font(FONT_PATH, 12)
     
     
-    def _draw_top(self):
-        text = self.font.render(f"POINTS: {str(self.game.POINTS)}", False, (255, 255, 255, 255))
-        self.screen.blit(text, (60, 30))
+    def _draw_bottom_right(self):
+        text = self.font.render(f"{str(self.game.POINTS)}", False, (255, 255, 255, 255))
+        self.screen.blit(text, (SIZE[0] / 4 * 3, 550))
 
 
-    def _draw_bottom(self):
+    def _draw_bottom_left(self):
         text = self.font.render(str(self.player.lives), False, (255, 255, 255))
         self.screen.blit(text, (60, 550))
 
@@ -35,6 +35,6 @@ class UI:
 
     
     def draw_ui(self):
-        self._draw_bottom()
-        self._draw_top()
+        self._draw_bottom_left()
+        self._draw_bottom_right()
     

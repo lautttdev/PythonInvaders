@@ -66,7 +66,7 @@ class Menu:
             return self.hide()
 
         self.screen.fill("black")
-        self.screen_1_text = self.font.render(str(self.GAME.PLAYER.lives), False, (255, 255, 255))
+        self.screen_2_text = self.font.render(str(self.GAME.PLAYER.lives), False, (255, 255, 255))
         self.screen.blit(self.screen_1_text, (SIZE[0] / 2, SIZE[1] / 2))
     
 

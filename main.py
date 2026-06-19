@@ -110,6 +110,8 @@ class Game:
     def RESET(self, all=False):
         if all: 
             self.PLAYER_GROUP.empty()
+            self.PLAYER.lives = self.PLAYER.max_lives
+            self.PLAYER.health = self.PLAYER.max_health
 
         self.PLAYER.current_state = "init"
         self.OVNI_GROUP.empty()
